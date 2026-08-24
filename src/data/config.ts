@@ -1,5 +1,5 @@
 const config = {
-  title: "Laudza Kusuma | Web3 & AI Developer",
+  title: "Laudza Kusuma | Blockchain & AI/ML Developer",
   description: {
     long: "Explore the portfolio of Laudza, a Web3 Developer and AI Enthusiast. Specializing in Sui Blockchain, Ethereum, and AI Integration. Let's build the decentralized future together!",
     short:
@@ -20,8 +20,9 @@ const config = {
 
   // for github stars button
   githubUsername: "laudzakusuma",
+  githubRepo: "laudza-portfolio",
 
-  site: "https://example.com", // Add the site property here
+  site: "https://laudza-portfolio.vercel.app", // Add the site property here
 
   get ogImg() {
     return this.site + "/assets/seo/og-image.png";
@@ -29,7 +30,7 @@ const config = {
   social: {
     twitter: "https://x.com/L508062",
     linkedin: "www.linkedin.com/in/laudza-kusuma",
-    instagram: "https://www.instagram.com/le0x_______",
+    instagram: "https://www.instagram.com/elk3yyyy",
     github: "https://github.com/laudzakusuma",
   },
 };
