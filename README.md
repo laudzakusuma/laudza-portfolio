@@ -1,186 +1,359 @@
-# 🚀 3D Portfolio
+# Portfolio
 
-A jaw-dropping developer portfolio packed with interactive 3D animations, buttery smooth transitions, and a space-themed aesthetic. Not your average portfolio template! This one has a fully interactive 3D keyboard where each keycap is a skill.
+A modern developer portfolio built to showcase my work across **Web3, AI, Blockchain, and Frontend Engineering**.
 
-> **Free to use!** This portfolio is open source. If you use it, a credit/link back would be really appreciated 🙏
+This portfolio combines interactive 3D experiences, smooth motion, and a dark futuristic aesthetic to create a personal space where I showcase the products, experiments, and technologies I'm building.
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/Naresh-Khatri/3d-portfolio)
-
-![Portfolio Preview](https://github.com/Naresh-Khatri/Portfolio/blob/main/public/assets/projects-screenshots/portfolio/landing.png?raw=true)
-
-## ✨ Features
-
-- **Interactive 3D Keyboard** — Custom Spline keyboard where each keycap represents a skill, revealing titles and descriptions on hover/press
-- **Buttery Animations** — GSAP + Framer Motion powered scroll, hover, and reveal animations
-- **Space Theme** — Floating particles on a dark canvas for a cosmic vibe
-- **Light & Dark Mode** — Full theme support with cheeky disclaimer toasts
-- **Responsive** — Works across all screen sizes
-- **Contact Form** — Email delivery via Resend
-- **Analytics** _(optional)_ — Umami analytics integration
-
-## 🛠️ Tech Stack
-
-| Layer | Technologies |
-|---|---|
-| **Framework** | Next.js 14, React 18, TypeScript |
-| **Styling** | Tailwind CSS, Shadcn UI, Aceternity UI |
-| **Animation** | GSAP, Framer Motion |
-| **3D** | Spline Runtime |
-| **Email** | Resend |
-| **Misc** | Lenis (smooth scroll), Zod, next-themes |
+> **Web3 • AI • Frontend • Blockchain**
 
 ---
 
-## 🚀 Getting Started
+## About This Portfolio
 
-### Prerequisites
+Welcome to my personal portfolio.
 
-- Node.js (v18+)
-- pnpm (recommended), npm, or yarn
+I'm **Laudza Kusuma**, a developer focused on building products at the intersection of **Web3, AI, Blockchain, and modern frontend engineering**.
 
-### Installation
+This website is designed to be more than a traditional portfolio. It is an interactive representation of the technologies, projects, and ideas I work with.
 
-1. **Clone the repository:**
+### What you'll find here
 
-    ```bash
-    git clone https://github.com/Naresh-Khatri/3d-portfolio.git
-    cd 3d-portfolio
-    ```
-
-2. **Install dependencies:**
-
-    ```bash
-    pnpm install
-    ```
-
-3. **Set up environment variables:**
-
-    Copy `.env.example` to `.env.local` and fill in the values:
-
-    ```bash
-    cp .env.example .env.local
-    ```
-
-    | Variable | Required | Description |
-    |---|---|---|
-    | `RESEND_API_KEY` | Yes | API key from [Resend](https://resend.com) for the contact form |
-    | `NEXT_PUBLIC_WS_URL` | No | WebSocket server URL for realtime features (cursors, chat, presence) |
-    | `UMAMI_DOMAIN` | No | Umami analytics script URL |
-    | `UMAMI_SITE_ID` | No | Umami website ID |
-
-4. **Run the development server:**
-
-    ```bash
-    pnpm dev
-    ```
-
-5. Open [http://localhost:3000](http://localhost:3000) and see the magic ✨
+* Interactive 3D skill experience
+* Smooth scroll and motion animations
+* Dark futuristic interface
+* Selected projects and experiments
+* Technology stack
+* Experience and achievements
+* Social links and contact information
+* Responsive design across desktop and mobile
+* Optimized production deployment
 
 ---
 
-## 🎨 Make It Your Own
+## What I Build
 
-All personal info is centralized in [`src/data/config.ts`](src/data/config.ts). Edit this single file to rebrand the portfolio:
+### Blockchain & Web3
+
+Building decentralized applications and blockchain-powered products with technologies such as:
+
+* Solidity
+* Sui Move
+* Stellar
+* Midnight
+* Smart Contracts
+* Web3 Applications
+* DeFi / Blockchain Infrastructure
+
+### Artificial Intelligence
+
+Exploring AI-powered products and intelligent interfaces involving:
+
+* AI applications
+* AI-assisted products
+* Intelligent automation
+* AI + Web3 integration
+* Agent-based experiences
+
+### Frontend Engineering
+
+Building modern, responsive, and interactive interfaces using:
+
+* React
+* Next.js
+* TypeScript
+* JavaScript
+* Framer Motion
+* GSAP
+* Three.js
+
+---
+
+## Featured Projects
+
+### Credence
+
+**Private Credit Passport for MSMEs**
+
+A privacy-focused financial identity and credit verification platform designed to help MSMEs prove financial credibility without unnecessarily exposing sensitive financial information.
+
+**Technologies**
+
+`Web3` `Midnight` `Stellar` `React` `TypeScript` `Blockchain`
+
+---
+
+### HEMORA
+
+An AI-focused healthcare technology project exploring how intelligent systems can support healthcare-related decision making and experiences.
+
+**Technologies**
+
+`AI` `Machine Learning` `React` `TypeScript`
+
+---
+
+### MEDIVAULT
+
+A technology project exploring the combination of digital health infrastructure, AI, and decentralized technologies.
+
+**Technologies**
+
+`AI` `Web3` `Blockchain` `React` `TypeScript`
+
+---
+
+## Technology Stack
+
+| Layer           | Technologies                                           |
+| --------------- | ------------------------------------------------------ |
+| **Frontend**    | React, Next.js, TypeScript, JavaScript                 |
+| **Blockchain**  | Solidity, Sui Move, Stellar, Midnight                  |
+| **AI**          | AI Applications, Machine Learning, Intelligent Systems |
+| **3D / Motion** | Three.js, GSAP, Framer Motion                          |
+| **Backend**     | Node.js                                                |
+| **Tools**       | Git, GitHub, Vercel                                    |
+
+---
+
+## Interactive 3D Skills
+
+The portfolio includes an interactive 3D keyboard where each key represents a technology from my stack.
+
+Skills currently represented in the experience can include:
+
+```text
+React
+TypeScript
+JavaScript
+Next.js
+Node.js
+Solidity
+Sui Move
+Stellar
+Midnight
+Three.js
+```
+
+The interactive keyboard is powered by **Spline** and connected to the skill data inside the application.
+
+To update the skills:
+
+1. Open the Spline scene.
+2. Update the corresponding keycaps.
+3. Match the keycap object names with the entries in `src/data/constants.ts`.
+4. Update the skill information in `SKILLS`.
+5. Export the updated scene back into `public/assets/`.
+
+The Spline object names and the skill definitions must remain synchronized for the interaction system to work correctly.
+
+---
+
+## Project Structure
+
+```text
+src/
+├── app/
+├── components/
+├── data/
+│   ├── config.ts
+│   ├── constants.ts
+│   └── projects.tsx
+├── hooks/
+├── lib/
+└── ...
+```
+
+### Main customization files
+
+| File                    | Purpose                                        |
+| ----------------------- | ---------------------------------------------- |
+| `src/data/config.ts`    | Personal identity, metadata, social links      |
+| `src/data/projects.tsx` | Projects and project information               |
+| `src/data/constants.ts` | Skills and experience                          |
+| `public/assets/`        | Images, screenshots, OG assets and other media |
+
+---
+
+## Configuration
+
+Personal information is centralized inside:
+
+```text
+src/data/config.ts
+```
+
+Example:
 
 ```ts
 const config = {
-  title: "Your Name | Your Title",
-  description: {
-    long: "Your long description for SEO...",
-    short: "Your short description...",
-  },
-  keywords: ["your", "keywords"],
-  author: "Your Name",
-  email: "you@example.com",
-  site: "https://yoursite.com",
+  title: "Laudza Kusuma | Blockchain Engineer",
 
-  // GitHub stars button in the header
-  githubUsername: "your-github-username",
-  githubRepo: "your-repo-name",
+  description: {
+    long: "Blockchain Engineer building at the intersection of Web3, AI, and frontend engineering.",
+    short: "Blockchain Engineer • Web3 • AI • Frontend",
+  },
+
+  keywords: [
+    "Laudza Kusuma",
+    "Blockchain Engineer",
+    "Web3 Developer",
+    "Frontend Developer",
+    "AI Developer",
+    "Solidity",
+    "Sui Move",
+    "Stellar",
+    "Midnight",
+  ],
+
+  author: "Laudza Kusuma",
+
+  email: "your-email@example.com",
+
+  site: "https://yourdomain.com",
+
+  githubUsername: "laudzakusuma",
+  githubRepo: "laudza-portfolio",
 
   social: {
-    twitter: "https://x.com/you",
-    linkedin: "https://linkedin.com/in/you",
-    instagram: "https://instagram.com/you",
-    facebook: "https://facebook.com/you",
-    github: "https://github.com/you",
+    twitter: "https://x.com/yourusername",
+    linkedin: "https://linkedin.com/in/yourusername",
+    instagram: "https://instagram.com/yourusername",
+    github: "https://github.com/laudzakusuma",
   },
 };
 ```
 
-Other files you'll want to customize:
-
-| File | What to change |
-|---|---|
-| `src/data/projects.tsx` | Your projects, screenshots, descriptions, and tech stacks |
-| `src/data/constants.ts` | Skills list (name, description, icon) and work experience |
-| `public/assets/` | Your images, OG image, and project screenshots |
-
 ---
 
-## ⌨️ Updating the 3D Keyboard Skills
+## Getting Started
 
-The 3D keyboard keycaps are baked into a Spline file. To update the skills displayed on the keyboard:
+### Requirements
 
-1. **Import** the `public/assets/skills-keyboard.spline` file into [Spline](https://spline.design/)
-2. **Unhide** the keycap objects you want to edit
-3. **Update** the logo images on each keycap to your new skill icons
-4. **Rename** each keycap object to match the skill's `name` field in `src/data/constants.ts` (e.g. `js`, `react`, `docker`)
-5. **Hide** all keycap objects again
-6. **Export** the scene and overwrite `public/assets/skills-keyboard.spline`
+* Node.js 18+
+* pnpm, npm, or yarn
 
-After updating the Spline file, make sure `src/data/constants.ts` has matching entries for every skill on the keyboard:
+### Installation
 
-```ts
-// Each keycap object name in Spline must match a key in SKILLS
-export const SKILLS: Record<SkillNames, Skill> = {
-  js: { name: "js", label: "JavaScript", shortDescription: "...", ... },
-  react: { name: "react", label: "React", shortDescription: "...", ... },
-  // ... add/remove entries to match your keyboard
-};
+Clone my repository:
+
+```bash
+git clone https://github.com/laudzakusuma/laudza-portfolio.git
+cd laudza-portfolio
 ```
 
-The `SkillNames` enum, `SKILLS` record, and the Spline keycap names must all stay in sync for the keyboard interactions to work correctly.
+Install dependencies:
+
+```bash
+pnpm install
+```
+
+Create the environment file:
+
+```bash
+cp .env.example .env.local
+```
+
+Configure the required environment variables.
+
+Then run the development server:
+
+```bash
+pnpm dev
+```
+
+Open:
+
+```text
+http://localhost:3000
+```
 
 ---
 
-## 🔌 Realtime Features (Optional)
+## Deployment
 
-The portfolio supports optional realtime features powered by a **separate backend API**:
+This portfolio can be deployed using **Vercel**.
 
-- 🖱️ **Live cursors** — See other visitors' cursors in realtime
-- 👥 **Online presence** — Shows who's currently on the site
-- 💬 **Chat** — Live chat between visitors
+### Deploy
 
-These features activate automatically when the `NEXT_PUBLIC_WS_URL` environment variable is set. Without it, the portfolio works perfectly fine as a static site — no realtime features, no backend dependency.
+1. Push the project to GitHub.
+2. Import the repository into Vercel.
+3. Configure environment variables.
+4. Deploy.
 
-> [!NOTE]
-> The backend API is **not open source**. This is intentional! Too many people have cloned the portfolio and claimed they built it from scratch. The realtime server stays private to keep the live experience unique make make it standout.
-
-
----
-
-## 🚀 Deployment
-
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/Naresh-Khatri/3d-portfolio)
-
-This site is deployed on **Vercel**. To deploy your own:
-
-1. Push your code to a GitHub repository
-2. Connect the repository to [Vercel](https://vercel.com)
-3. Add your environment variables in the Vercel dashboard
-4. Vercel handles the rest — automatic deployments on every push
+After deployment, every push to the main branch can automatically trigger a new production deployment.
 
 ---
 
-## 🤝 Contributing
+## Optional Realtime Features
 
-If you'd like to contribute or suggest improvements, feel free to open an issue or submit a pull request. All contributions are welcome!
+The portfolio architecture also supports optional realtime functionality such as:
+
+* Live cursors
+* Online presence
+* Realtime chat
+* Visitor interactions
+
+These features can be enabled through:
+
+```env
+NEXT_PUBLIC_WS_URL=your-websocket-server
+```
+
+Without the realtime backend, the portfolio works normally as a static/standard web experience.
 
 ---
 
-## 📄 License
+## Design Philosophy
 
-This project is open source and available under the [MIT License](LICENSE).
+The visual direction of this portfolio is based on three principles:
 
-If you use this portfolio, a credit or link back to the [original repo](https://github.com/Naresh-Khatri/3d-portfolio) would be much appreciated ❤️
+**Minimal**
+
+Keep the interface clean so the projects remain the main focus.
+
+**Interactive**
+
+Motion and interaction should communicate something, not exist only as decoration.
+
+**Technical**
+
+The interface should reflect the kind of products I build: modern, experimental, and technology-driven.
+
+---
+
+## Contact
+
+I'm always interested in building interesting things around:
+
+**Web3 · Blockchain · AI · Frontend · Creative Technology**
+
+GitHub:
+https://github.com/laudzakusuma
+
+LinkedIn:
+https://linkedin.com/in/yourusername
+
+X:
+https://x.com/yourusername
+
+---
+
+## License & Attribution
+
+This portfolio is based on an open-source portfolio project originally created by **Naresh Khatri** and distributed under the **MIT License**.
+
+The original project's license and copyright notice are retained in this repository as required by the license.
+
+The content, personal information, projects, branding, and portfolio presentation in this repository have been customized for **Laudza Kusuma**.
+
+Original repository:
+
+https://github.com/Naresh-Khatri/3d-portfolio
+
+---
+
+## Built with
+
+**React · Next.js · TypeScript · Tailwind CSS · GSAP · Framer Motion · Spline · Lenis**
+
+Built and customized by **Laudza Kusuma**.
